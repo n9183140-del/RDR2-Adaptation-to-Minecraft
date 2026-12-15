@@ -2,6 +2,10 @@
 
 A community-made Western-themed mod for Minecraft Java Edition. This repository contains the playable build, not the development workspace.
 
+## Downloads
+
+[Download any of the 44 archived versions](https://github.com/n9183140-del/RDR2-Adaptation-to-Minecraft/releases/tag/reddead-versions). Install only one JAR at a time.
+
 ## Install
 
 1. Set up a Minecraft Java **26.2** profile with **NeoForge 26.2.0.95** (or a compatible 26.2.x build) and **Java 25**.
